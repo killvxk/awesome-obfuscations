@@ -88,4 +88,6 @@ https://github.com/KomiMoe/Arkari
 
 https://github.com/HimitsuShell/HimitsuObfuscator
 
+https://github.com/RefuseOdd/curdle
+
 
